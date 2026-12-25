@@ -2,7 +2,7 @@
 
 Simulation and figure code for the manuscript
 
-> M. Ji, D. Zhao, Q. Pan, *Traffic breakdown in urban road networks with higher-order capacity coupling: Hypergraph fluid-queue theory and active-inference control*.
+> M. Ji, D. Zhao, Q. Pan, *Traffic breakdown in urban road networks with higher-order capacity coupling: Hypergraph fluid-queue theory and boundary metering*.
 
 The repository contains the hypergraph fluid-queue (HFQ) model, a signalized-grid simulator, the active-inference (AIF) signal and metering controller with its baselines, and the stored results behind every figure and table.
 
