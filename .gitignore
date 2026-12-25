@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/
+*.aux
+*.log
+figures/*.pdf
+figures/*.png

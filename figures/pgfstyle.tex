@@ -1,0 +1,40 @@
+% Shared style for the PGFPlots/TikZ figures of the HFQ-AIF manuscript.
+% Fonts: txfonts (Times), the font of the manuscript itself.
+\usepackage{txfonts}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{groupplots}
+\usepackage{pgfplotstable}
+\usetikzlibrary{arrows.meta,patterns,calc}
+% palette (same hex values as figstyle.py)
+\definecolor{cblue}{HTML}{1F4E79}
+\definecolor{corange}{HTML}{B8622B}
+\definecolor{cred}{HTML}{9B1C31}
+\definecolor{cpurple}{HTML}{5E3C78}
+\definecolor{cgold}{HTML}{B08A2E}
+\definecolor{cgrey}{HTML}{3F4650}
+\definecolor{cdblue}{HTML}{16324F}
+\definecolor{flblue}{HTML}{7F9FC2}
+\definecolor{forange}{HTML}{CC8F68}
+\definecolor{csteel}{HTML}{4C80B0}
+\definecolor{croad}{HTML}{C4C7CC}
+\definecolor{cedge}{HTML}{4A4F57}
+\definecolor{ccar}{HTML}{23272E}
+\pgfplotsset{
+  hfq/.style={
+    scale only axis,
+    axis line style={line width=0.5pt},
+    every tick/.style={line width=0.5pt, black},
+    major tick length=2.6pt, minor tick length=1.5pt,
+    tick align=inside, tick pos=both,
+    tick label style={font=\scriptsize},
+    label style={font=\footnotesize},
+    xlabel style={yshift=2pt}, ylabel style={yshift=-2pt},
+    legend style={font=\scriptsize, draw=none, fill=none, inner sep=1pt, row sep=-1.5pt},
+    legend cell align=left,
+    every axis plot/.append style={line width=0.8pt},
+    /pgf/number format/fixed, scaled ticks=false,
+    clip marker paths=true,
+  },
+}
+\tikzset{panel/.style={font=\bfseries\small, inner sep=0pt}}
