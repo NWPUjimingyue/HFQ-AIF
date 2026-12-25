@@ -69,6 +69,7 @@ for F in F1 F2 F3; do PRESS=1 MARLNET=out/marl_net_v3.pkl python exp_final2.py $
 python exp_final2.py F4; python exp_final2.py F5
 python exp_box.py; python exp_interact.py; python exp_e6b.py; python analyze_e6b.py
 python exp_rev.py out/rev_test0.pkl new.pkl  # repeats the jobs stored in a result file
+python exp_rev.py out/rev_fold0.pkl new.pkl  # set-point at the fold of the HFQ model, no tuning
 # real networks and recorded demand (Section 6.8)
 for n in Friedrichshain Prenzlauerberg Tiergarten Mitte; do python exp_real.py det $n; python exp_real.py stoch $n; done
 for d in Jinan Jinan2500 Jinan2000; do python exp_realdemand.py ramp $d; done
