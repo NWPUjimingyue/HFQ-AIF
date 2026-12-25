@@ -1,6 +1,6 @@
-"""Fig. 10: nuclei of the first six breakdowns of the minimal branch (HO) on the Friedrichshain network of Berlin
+"""Fig. 9: nuclei of the first six breakdowns of the minimal branch (HO) on the Friedrichshain network of Berlin
 (Transportation Networks for Research), with conflict areas. Numbers give the order of the breakdowns.
-Usage: python fig10_realnet.py OUTDIR [DATADIR]; needs real_det_Friedrichshain.pkl (exp_real.py)."""
+Usage: python fig09_realnet.py OUTDIR [DATADIR]; needs real_det_Friedrichshain.pkl (exp_real.py)."""
 import sys, pickle, numpy as np, matplotlib.pyplot as plt
 import matplotlib.patheffects as pe
 from matplotlib.collections import LineCollection
@@ -33,5 +33,5 @@ h = [Line2D([], [], color=C['red'], lw=2.6), Line2D([], [], color=C['grey'], mar
 ax.legend(h, ['breakdown nucleus (order)', 'conflict area', 'link'], loc='upper center', bbox_to_anchor=(0.5, -0.01), fontsize=7, ncols=2,
           handlelength=1.4, columnspacing=0.9, handletextpad=0.4, labelspacing=0.25)
 
-fig.savefig(f'{OUT}/fig10_realnet.pdf', dpi=600, backend='pgf')
-fig.savefig(f'{OUT}/fig10_realnet.png', dpi=300)
+fig.savefig(f'{OUT}/fig9_realnet.pdf', dpi=600, backend='pgf')
+fig.savefig(f'{OUT}/fig9_realnet.png', dpi=300)

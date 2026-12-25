@@ -1,5 +1,5 @@
-"""Fig. 7: link occupancy of the signalized grid under the 8-h demand ramp (FT versus AIF).
-Usage: python fig07_grid.py OUTDIR [DATADIR]; needs F1_a.pkl (exp_final2.py F1) and gridsim.py."""
+"""Fig. 6: link occupancy of the signalized grid under the 8-h demand ramp (FT versus AIF).
+Usage: python fig06_grid.py OUTDIR [DATADIR]; needs F1_a.pkl (exp_final2.py F1) and gridsim.py."""
 import sys, os, pickle, numpy as np, matplotlib.pyplot as plt
 from matplotlib.patches import Polygon, Rectangle
 from matplotlib.collections import LineCollection
@@ -55,5 +55,5 @@ cb = fig.colorbar(ScalarMappable(norm=Normalize(0, 1), cmap=OCC), cax=cax); cb.s
 cb.solids.set_rasterized(False); cb.solids.set_edgecolor("face")  # vector colour bar without seams
 cb.set_ticks([0, 0.5, 1])
 
-fig.savefig(f'{OUT}/fig7_grid.pdf', dpi=600, backend='pgf')
-fig.savefig(f'{OUT}/fig7_grid.png', dpi=300)
+fig.savefig(f'{OUT}/fig6_grid.pdf', dpi=600, backend='pgf')
+fig.savefig(f'{OUT}/fig6_grid.png', dpi=300)

@@ -1,9 +1,9 @@
-% Fig. 3: mean-field fold (a) and its protection by belief-based gating (b); m = 2, alpha = 0.1, beta = 0.8.
-% Data: pgfdata/fig3a_curve.dat, fig3a_folds.dat, fig3b_load.dat (export_pgfdata.py).
+% Fig. 2: mean-field fold (a) and its protection by belief-based gating (b); m = 2, alpha = 0.1, beta = 0.8.
+% Data: pgfdata/fig2a_curve.dat, fig2a_folds.dat, fig2b_load.dat (export_pgfdata.py).
 \documentclass[border=1pt]{standalone}
 \input{pgfstyle}
 \begin{document}
-\pgfplotstableread{pgfdata/fig3a_folds.dat}\folds
+\pgfplotstableread{pgfdata/fig2a_folds.dat}\folds
 \pgfplotstablegetelem{0}{rp}\of\folds \let\rplus\pgfplotsretval
 \pgfplotstablegetelem{0}{xp}\of\folds \let\xplus\pgfplotsretval
 \pgfplotstablegetelem{0}{xj}\of\folds \let\xjump\pgfplotsretval
@@ -18,8 +18,8 @@
 \nextgroupplot[xmin=0.3, xmax=1.1, ymin=0, ymax=1, xtick={0.5,1}, xticklabels={0.5,1.0},
   ytick={0,0.2,0.4,0.6,0.8,1}, yticklabels={0,0.2,0.4,0.6,0.8,1.0},
   xlabel={demand $\rho$}, ylabel={equilibrium occupancy $x$}, unbounded coords=jump]
-\addplot[cblue, line width=1.0pt] table[x=rho, y=xs] {pgfdata/fig3a_curve.dat};
-\addplot[cblue, line width=0.9pt, dash pattern=on 2.6pt off 1.6pt] table[x=rho, y=xu] {pgfdata/fig3a_curve.dat};
+\addplot[cblue, line width=1.0pt] table[x=rho, y=xs] {pgfdata/fig2a_curve.dat};
+\addplot[cblue, line width=0.9pt, dash pattern=on 2.6pt off 1.6pt] table[x=rho, y=xu] {pgfdata/fig2a_curve.dat};
 \draw[cred, line width=0.8pt, -{Stealth[length=3.8pt, width=3pt]}] (axis cs:\rplus,\xplus+0.03) -- (axis cs:\rplus,\xjump-0.03);
 \draw[cred, line width=0.8pt, -{Stealth[length=3.8pt, width=3pt]}] (axis cs:\rminus,\xminus-0.03) -- (axis cs:\rminus,\xfall+0.03);
 \addplot[only marks, mark=*, mark size=1.5pt, cred] coordinates {(\rplus,\xplus) (\rminus,\xminus)};
@@ -31,12 +31,12 @@
   xlabel={belief s.d.\ $\sigma_{\rm b}$}, ylabel={critical load $\rho_{\rm c}^{\varepsilon}$},
   legend style={at={(0.03,0.02)}, anchor=south west}]
 \draw[black, line width=0.5pt, dotted] (axis cs:0,\rplus) -- (axis cs:0.13,\rplus);
-\addplot[cred, line width=1.1pt, mark=diamond*, mark size=1.9pt, mark repeat=6, mark options={solid}] table[x=sb, y=AIF] {pgfdata/fig3b_load.dat};
+\addplot[cred, line width=1.1pt, mark=diamond*, mark size=1.9pt, mark repeat=6, mark options={solid}] table[x=sb, y=AIF] {pgfdata/fig2b_load.dat};
 \addlegendentry{AIF}
-\addplot[corange, line width=0.9pt, mark=triangle*, mark size=1.9pt, mark repeat=6, mark options={solid}] table[x=sb, y=CE] {pgfdata/fig3b_load.dat};
+\addplot[corange, line width=0.9pt, mark=triangle*, mark size=1.9pt, mark repeat=6, mark options={solid}] table[x=sb, y=CE] {pgfdata/fig2b_load.dat};
 \addlegendentry{CE}
-\addplot[cgrey, line width=0.6pt, dash pattern=on 2.6pt off 1.6pt, forget plot] table[x=sb, y=corAIF] {pgfdata/fig3b_load.dat};
-\addplot[cgrey, line width=0.6pt, dash pattern=on 2.6pt off 1.6pt, forget plot] table[x=sb, y=corCE] {pgfdata/fig3b_load.dat};
+\addplot[cgrey, line width=0.6pt, dash pattern=on 2.6pt off 1.6pt, forget plot] table[x=sb, y=corAIF] {pgfdata/fig2b_load.dat};
+\addplot[cgrey, line width=0.6pt, dash pattern=on 2.6pt off 1.6pt, forget plot] table[x=sb, y=corCE] {pgfdata/fig2b_load.dat};
 \addlegendimage{cgrey, line width=0.6pt, dash pattern=on 2.6pt off 1.6pt}
 \addlegendentry{Corollary~3}
 \end{groupplot}

@@ -1,5 +1,5 @@
-"""Fig. 4: irreducible (HO) versus pairwise coupling with identical mean field (PW).
-Usage: python fig04_isomf.py OUTDIR [DATADIR]; needs H1.pkl, H1c.pkl, H1d.pkl, snap.pkl (exp_hyper.py, exp_hyper_extra.py, exp_snap.py)."""
+"""Fig. 3: irreducible (HO) versus pairwise coupling with identical mean field (PW).
+Usage: python fig03_isomf.py OUTDIR [DATADIR]; needs H1.pkl, H1c.pkl, H1d.pkl, snap.pkl (exp_hyper.py, exp_hyper_extra.py, exp_snap.py)."""
 import sys, pickle, os, numpy as np, matplotlib.pyplot as plt, networkx as nx
 from matplotlib.collections import LineCollection
 from matplotlib.lines import Line2D
@@ -49,8 +49,8 @@ cb = fig.colorbar(sc, cax=cax, orientation='vertical'); cb.set_ticks([0, 0.5, 1]
 cb.solids.set_rasterized(False); cb.solids.set_edgecolor("face")  # vector colour bar without seams
 cb.set_label(r'occupancy $x_i$', labelpad=2, fontsize=8)
 
-fig.savefig(f'{OUT}/fig4_isomf.pdf', dpi=600, backend='pgf')
-fig.savefig(f'{OUT}/fig4_isomf.png', dpi=300)
+fig.savefig(f'{OUT}/fig3_isomf.pdf', dpi=600, backend='pgf')
+fig.savefig(f'{OUT}/fig3_isomf.png', dpi=300)
 for Q in [None] + Qs:
     for mode in ['HO', 'PW']:
         l = loads(Q, mode); print(Q, mode, 'b %.3f r %.3f' % (l[:, 0].mean(), l[:, 1].mean()))

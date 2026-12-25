@@ -1,5 +1,5 @@
-% Fig. 6: hyperedge overlap. (a) a node with four triads at low and high overlap;
-% (b) breakdown and recovery loads versus overlap (mean and range over three realizations). Data: pgfdata/fig6b_overlap.dat.
+% Fig. 5: hyperedge overlap. (a) a node with four triads at low and high overlap;
+% (b) breakdown and recovery loads versus overlap (mean and range over three realizations). Data: pgfdata/fig5b_overlap.dat.
 \documentclass[border=1pt]{standalone}
 \input{pgfstyle}
 \begin{document}
@@ -37,11 +37,11 @@
   error bars/error bar style={line width=0.5pt, solid}, error bars/error mark options={rotate=90, mark size=1.4pt, line width=0.5pt}]
 \addplot[cblue, line width=0.8pt, mark=*, mark size=1.4pt, mark options={solid},
   error bars/.cd, y dir=both, y explicit]
-  table[x=T, y=rb, y error plus expr=\thisrow{rbmax}-\thisrow{rb}, y error minus expr=\thisrow{rb}-\thisrow{rbmin}] {pgfdata/fig6b_overlap.dat};
+  table[x=T, y=rb, y error plus expr=\thisrow{rbmax}-\thisrow{rb}, y error minus expr=\thisrow{rb}-\thisrow{rbmin}] {pgfdata/fig5b_overlap.dat};
 \addlegendentry{breakdown $\rho_{\rm b}$}
 \addplot[corange, line width=0.8pt, dash pattern=on 2.6pt off 1.6pt, mark=square*, mark size=1.3pt, mark options={solid, fill=white},
   error bars/.cd, y dir=both, y explicit]
-  table[x=T, y=rr, y error plus expr=\thisrow{rrmax}-\thisrow{rr}, y error minus expr=\thisrow{rr}-\thisrow{rrmin}] {pgfdata/fig6b_overlap.dat};
+  table[x=T, y=rr, y error plus expr=\thisrow{rrmax}-\thisrow{rr}, y error minus expr=\thisrow{rr}-\thisrow{rrmin}] {pgfdata/fig5b_overlap.dat};
 \addlegendentry{recovery $\rho_{\rm r}$}
 \end{axis}
 \node[panel, anchor=south west] at ($(5.02cm,2.78cm)+(-0.98,0.10)$) {(b)};

@@ -37,11 +37,11 @@ Run in `figures/`:
 
 ```
 export PYTHONPATH=../code:.
-python export_pgfdata.py                     # data of Figs. 3, 5, 6, 8 and 9
-pdflatex fig01_schematic.tex                 # same for fig02, fig03, fig05, fig06, fig08 and fig09
-python fig04_isomf.py . ../code/out
-python fig07_grid.py . ../code/out
-python fig10_realnet.py . ../code/out
+python export_pgfdata.py                     # data of Figs. 2, 4, 5, 7 and 8
+pdflatex fig01_schematic.tex                 # same for fig02, fig04, fig05, fig07 and fig08
+python fig03_isomf.py . ../code/out
+python fig06_grid.py . ../code/out
+python fig09_realnet.py . ../code/out
 ```
 
 Run in `code/`:

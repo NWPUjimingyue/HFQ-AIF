@@ -1,19 +1,19 @@
-% Fig. 5: (a) tolerated seed versus feedback share; (b) breakdown load versus Q^(-2/3).
+% Fig. 4: (a) tolerated seed versus feedback share; (b) breakdown load versus Q^(-2/3).
 \documentclass[border=1pt]{standalone}
 \input{pgfstyle}
 \begin{document}
 \begin{tikzpicture}
 \begin{groupplot}[group style={group size=2 by 1, horizontal sep=1.42cm}, hfq, width=2.92cm, height=2.78cm]
 \nextgroupplot[xmin=-0.04, xmax=0.64, ymin=0, ymax=0.6, xtick={0,0.3,0.6}, ytick={0,0.2,0.4,0.6}, yticklabels={0,0.2,0.4,0.6}, xlabel={upstream share $\eta$}, ylabel={tolerated seed}, legend style={at={(0.03,0.97)}, anchor=north west}]
-\addplot[cblue, mark=*, mark size=1.5pt] table[x=eta, y=HO] {pgfdata/fig5a_upstream.dat}; \addlegendentry{HO}
-\addplot[corange, mark=square*, mark size=1.4pt] table[x=eta, y=PW] {pgfdata/fig5a_upstream.dat}; \addlegendentry{PW}
-\addplot[cpurple, mark=triangle*, mark size=1.8pt] table[x=eta, y=OR] {pgfdata/fig5a_upstream.dat}; \addlegendentry{OR}
+\addplot[cblue, mark=*, mark size=1.5pt] table[x=eta, y=HO] {pgfdata/fig4a_upstream.dat}; \addlegendentry{HO}
+\addplot[corange, mark=square*, mark size=1.4pt] table[x=eta, y=PW] {pgfdata/fig4a_upstream.dat}; \addlegendentry{PW}
+\addplot[cpurple, mark=triangle*, mark size=1.8pt] table[x=eta, y=OR] {pgfdata/fig4a_upstream.dat}; \addlegendentry{OR}
 \draw[cblue, line width=0.8pt, -{Stealth[length=3.4pt, width=2.8pt]}] (axis cs:0.6,0.5) -- (axis cs:0.6,0.58);
 \nextgroupplot[xmin=0, xmax=0.175, ymin=0.70, ymax=0.86, xtick={0,0.05,0.10,0.15}, xticklabels={0,0.05,0.10,0.15}, ytick={0.70,0.75,0.80,0.85}, yticklabels={0.70,0.75,0.80,0.85}, xlabel={$Q^{-2/3}$}, ylabel={breakdown load $\rho_{\rm b}$}, legend style={at={(0.03,0.03)}, anchor=south west}]
 \addplot[cblue, line width=0.7pt, domain=0:0.175, forget plot] {0.85053+(-0.44566)*x};
 \addplot[corange, line width=0.7pt, domain=0:0.175, forget plot] {0.84730+(-0.82958)*x};
-\addplot[only marks, cblue, mark=*, mark size=1.5pt] table[x=q, y=HO] {pgfdata/fig5b_noise.dat}; \addlegendentry{HO}
-\addplot[only marks, corange, mark=square*, mark size=1.4pt] table[x=q, y=PW] {pgfdata/fig5b_noise.dat}; \addlegendentry{PW}
+\addplot[only marks, cblue, mark=*, mark size=1.5pt] table[x=q, y=HO] {pgfdata/fig4b_noise.dat}; \addlegendentry{HO}
+\addplot[only marks, corange, mark=square*, mark size=1.4pt] table[x=q, y=PW] {pgfdata/fig4b_noise.dat}; \addlegendentry{PW}
 \end{groupplot}
 \node[panel, anchor=south west] at ($(group c1r1.north west)+(-0.98,0.10)$) {(a)};
 \node[panel, anchor=south west] at ($(group c2r1.north west)+(-0.98,0.10)$) {(b)};

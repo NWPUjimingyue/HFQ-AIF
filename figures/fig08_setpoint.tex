@@ -1,4 +1,4 @@
-% Fig. 9: (a) total time per vehicle versus set-point; (b) delay versus sensing noise.
+% Fig. 8: (a) total time per vehicle versus set-point; (b) delay versus sensing noise.
 \documentclass[border=1pt]{standalone}
 \input{pgfstyle}
 \begin{document}
@@ -10,15 +10,15 @@
 \node[anchor=north west, font=\scriptsize, inner sep=1.5pt] at (axis cs:0.324,50) {$x_+$};
 \draw[cgrey, line width=0.6pt, dash pattern=on 2.6pt off 1.6pt] (axis cs:0.195,27.35) -- (axis cs:0.435,27.35);
 \node[anchor=south east, font=\scriptsize, inner sep=1.5pt, text=cgrey] at (axis cs:0.40,27.35) {MP};
-\addplot[cred, line width=1.0pt, mark=diamond*, mark size=1.8pt] table[x=x, y=AIF] {pgfdata/fig9a_setpoint.dat}; \addlegendentry{AIF}
+\addplot[cred, line width=1.0pt, mark=diamond*, mark size=1.8pt] table[x=x, y=AIF] {pgfdata/fig8a_setpoint.dat}; \addlegendentry{AIF}
 \addlegendimage{cpurple, line width=0.8pt, mark=triangle*, mark size=1.7pt} \addlegendentry{CC-MPC}
-\addplot[cgold, mark=square*, mark size=1.3pt] table[x=x, y=MPCabs] {pgfdata/fig9a_setpoint.dat}; \addlegendentry{MPC-abs}
-\addplot[csteel, mark=pentagon*, mark size=1.6pt] table[x=x, y=PIMP] {pgfdata/fig9a_setpoint.dat}; \addlegendentry{PI}
+\addplot[cgold, mark=square*, mark size=1.3pt] table[x=x, y=MPCabs] {pgfdata/fig8a_setpoint.dat}; \addlegendentry{MPC-abs}
+\addplot[csteel, mark=pentagon*, mark size=1.6pt] table[x=x, y=PIMP] {pgfdata/fig8a_setpoint.dat}; \addlegendentry{PI}
 \nextgroupplot[xmin=-0.1, xmax=3.1, ymin=100, ymax=520, xtick={0,1,2,3}, ytick={100,200,300,400,500}, xlabel={sensing noise $\nu$}, ylabel={delay (s)}]
-\addplot[cred, line width=1.0pt, mark=diamond*, mark size=1.8pt] table[x=nu, y=AIF] {pgfdata/fig9b_noise.dat};
-\addplot[cpurple, mark=triangle*, mark size=1.7pt] table[x=nu, y=CCMPC] {pgfdata/fig9b_noise.dat};
-\addplot[cgold, mark=square*, mark size=1.3pt] table[x=nu, y=MPCabs] {pgfdata/fig9b_noise.dat};
-\addplot[csteel, mark=pentagon*, mark size=1.6pt] table[x=nu, y=PIMP] {pgfdata/fig9b_noise.dat};
+\addplot[cred, line width=1.0pt, mark=diamond*, mark size=1.8pt] table[x=nu, y=AIF] {pgfdata/fig8b_noise.dat};
+\addplot[cpurple, mark=triangle*, mark size=1.7pt] table[x=nu, y=CCMPC] {pgfdata/fig8b_noise.dat};
+\addplot[cgold, mark=square*, mark size=1.3pt] table[x=nu, y=MPCabs] {pgfdata/fig8b_noise.dat};
+\addplot[csteel, mark=pentagon*, mark size=1.6pt] table[x=nu, y=PIMP] {pgfdata/fig8b_noise.dat};
 \end{groupplot}
 \node[panel, anchor=south west] at ($(group c1r1.north west)+(-0.98,0.10)$) {(a)};
 \node[panel, anchor=south west] at ($(group c2r1.north west)+(-0.98,0.10)$) {(b)};
