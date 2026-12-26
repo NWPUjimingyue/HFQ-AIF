@@ -1,11 +1,11 @@
 % Fig. 5: hyperedge overlap. (a) a node with four triads at low and high overlap;
 % (b) breakdown and recovery loads versus overlap (mean and range over three realizations). Data: pgfdata/fig5b_overlap.dat.
-\documentclass[border=1pt]{standalone}
+\documentclass[11pt,border=1pt]{standalone}
 \input{pgfstyle}
 \begin{document}
 \begin{tikzpicture}
-% ---------- (a) node with four triads (drawing units: 1 = 3.9 cm)
-\begin{scope}[x=3.9cm, y=3.9cm, shift={(0,-0.08)}]
+% ---------- (a) node with four triads (drawing units: 1 = 6.6 cm)
+\begin{scope}[x=6.6cm, y=6.6cm, shift={(0,-0.09)}]
   % low overlap: four disjoint triads around the central node
   \coordinate (c1) at (0.25,0.47);
   \foreach \a in {45,135,225,315} {
@@ -13,10 +13,10 @@
       (c1) -- ($(c1)+({\a-17.19}:0.20)$) -- ($(c1)+({\a+17.19}:0.20)$) -- cycle;
   }
   \foreach \a in {45,135,225,315} {
-    \filldraw[fill=cgrey, draw=black, line width=0.5pt] ($(c1)+({\a-17.19}:0.20)$) circle (2.2pt);
-    \filldraw[fill=cgrey, draw=black, line width=0.5pt] ($(c1)+({\a+17.19}:0.20)$) circle (2.2pt);
+    \filldraw[fill=cgrey, draw=black, line width=0.5pt] ($(c1)+({\a-17.19}:0.20)$) circle (3pt);
+    \filldraw[fill=cgrey, draw=black, line width=0.5pt] ($(c1)+({\a+17.19}:0.20)$) circle (3pt);
   }
-  \filldraw[fill=cred, draw=black, line width=0.5pt] (c1) circle (2.8pt);
+  \filldraw[fill=cred, draw=black, line width=0.5pt] (c1) circle (3.8pt);
   \node[font=\footnotesize] at (0.25,0.13) {$T_i=0$, $S_i=8$};
   % high overlap: four triads that share the same four neighbours
   \coordinate (c2) at (0.75,0.47);
@@ -24,13 +24,13 @@
   \foreach \u/\v in {0/1,1/2,2/3,0/2} {
     \filldraw[fill=flblue, draw=cdblue, line width=0.6pt, line join=round] (c2) -- (n\u) -- (n\v) -- cycle;
   }
-  \foreach \k in {0,1,2,3} { \filldraw[fill=cgrey, draw=black, line width=0.5pt] (n\k) circle (2.2pt); }
-  \filldraw[fill=cred, draw=black, line width=0.5pt] (c2) circle (2.8pt);
+  \foreach \k in {0,1,2,3} { \filldraw[fill=cgrey, draw=black, line width=0.5pt] (n\k) circle (3pt); }
+  \filldraw[fill=cred, draw=black, line width=0.5pt] (c2) circle (3.8pt);
   \node[font=\footnotesize] at (0.75,0.13) {$T_i=1$, $S_i=4$};
 \end{scope}
-\node[panel, anchor=south west] at (-0.02,2.88) {(a)};
+\node[panel, anchor=south west] at (-0.02,4.62) {(a)};
 % ---------- (b) breakdown and recovery loads versus overlap
-\begin{axis}[hfq, at={(5.02cm,0)}, width=2.92cm, height=2.78cm, xmin=-0.04, xmax=1.04, ymin=0.60, ymax=0.80,
+\begin{axis}[hfq, at={(8.55cm,0)}, width=6.45cm, height=4.5cm, xmin=-0.04, xmax=1.04, ymin=0.60, ymax=0.80,
   xtick={0,0.5,1}, xticklabels={0,0.5,1.0}, ytick={0.60,0.65,0.70,0.75,0.80}, yticklabels={0.60,0.65,0.70,0.75,0.80},
   xlabel={overlap $T^{(2)}$}, ylabel={transition load},
   legend style={at={(0.97,0.50)}, anchor=east},
@@ -44,6 +44,6 @@
   table[x=T, y=rr, y error plus expr=\thisrow{rrmax}-\thisrow{rr}, y error minus expr=\thisrow{rr}-\thisrow{rrmin}] {pgfdata/fig5b_overlap.dat};
 \addlegendentry{recovery $\rho_{\rm r}$}
 \end{axis}
-\node[panel, anchor=south west] at ($(5.02cm,2.78cm)+(-0.98,0.10)$) {(b)};
+\node[panel, anchor=south west] at ($(8.55cm,4.5cm)+(-1.2,0.12)$) {(b)};
 \end{tikzpicture}
 \end{document}

@@ -1,6 +1,6 @@
 % Fig. 2: mean-field fold (a) and its protection by belief-based gating (b); m = 2, alpha = 0.1, beta = 0.8.
 % Data: pgfdata/fig2a_curve.dat, fig2a_folds.dat, fig2b_load.dat (export_pgfdata.py).
-\documentclass[border=1pt]{standalone}
+\documentclass[11pt,border=1pt]{standalone}
 \input{pgfstyle}
 \begin{document}
 \pgfplotstableread{pgfdata/fig2a_folds.dat}\folds
@@ -13,7 +13,7 @@
 \pgfmathsetmacro{\yup}{0.5*(\xplus+\xjump)}
 \pgfmathsetmacro{\ydn}{0.5*(\xfall+\xminus)}
 \begin{tikzpicture}
-\begin{groupplot}[group style={group size=2 by 1, horizontal sep=1.42cm}, hfq, width=2.92cm, height=2.78cm]
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=1.95cm}, hfq, width=6.45cm, height=4.5cm]
 % (a) equilibria and hysteresis loop
 \nextgroupplot[xmin=0.3, xmax=1.1, ymin=0, ymax=1, xtick={0.5,1}, xticklabels={0.5,1.0},
   ytick={0,0.2,0.4,0.6,0.8,1}, yticklabels={0,0.2,0.4,0.6,0.8,1.0},
@@ -40,7 +40,7 @@
 \addlegendimage{cgrey, line width=0.6pt, dash pattern=on 2.6pt off 1.6pt}
 \addlegendentry{Corollary~3}
 \end{groupplot}
-\node[panel, anchor=south west] at ($(group c1r1.north west)+(-0.98,0.10)$) {(a)};
-\node[panel, anchor=south west] at ($(group c2r1.north west)+(-0.98,0.10)$) {(b)};
+\node[panel, anchor=south west] at ($(group c1r1.north west)+(-1.2,0.12)$) {(a)};
+\node[panel, anchor=south west] at ($(group c2r1.north west)+(-1.2,0.12)$) {(b)};
 \end{tikzpicture}
 \end{document}

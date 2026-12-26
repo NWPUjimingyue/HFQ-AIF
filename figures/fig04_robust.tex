@@ -1,9 +1,9 @@
 % Fig. 4: (a) tolerated seed versus feedback share; (b) breakdown load versus Q^(-2/3).
-\documentclass[border=1pt]{standalone}
+\documentclass[11pt,border=1pt]{standalone}
 \input{pgfstyle}
 \begin{document}
 \begin{tikzpicture}
-\begin{groupplot}[group style={group size=2 by 1, horizontal sep=1.42cm}, hfq, width=2.92cm, height=2.78cm]
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=1.95cm}, hfq, width=6.45cm, height=4.5cm]
 \nextgroupplot[xmin=-0.04, xmax=0.64, ymin=0, ymax=0.6, xtick={0,0.3,0.6}, ytick={0,0.2,0.4,0.6}, yticklabels={0,0.2,0.4,0.6}, xlabel={upstream share $p_{\rm u}$}, ylabel={tolerated seed}, legend style={at={(0.03,0.97)}, anchor=north west}]
 \addplot[cblue, mark=*, mark size=1.5pt] table[x=eta, y=HO] {pgfdata/fig4a_upstream.dat}; \addlegendentry{HO}
 \addplot[corange, mark=square*, mark size=1.4pt] table[x=eta, y=PW] {pgfdata/fig4a_upstream.dat}; \addlegendentry{PW}
@@ -15,7 +15,7 @@
 \addplot[only marks, cblue, mark=*, mark size=1.5pt] table[x=q, y=HO] {pgfdata/fig4b_noise.dat}; \addlegendentry{HO}
 \addplot[only marks, corange, mark=square*, mark size=1.4pt] table[x=q, y=PW] {pgfdata/fig4b_noise.dat}; \addlegendentry{PW}
 \end{groupplot}
-\node[panel, anchor=south west] at ($(group c1r1.north west)+(-0.98,0.10)$) {(a)};
-\node[panel, anchor=south west] at ($(group c2r1.north west)+(-0.98,0.10)$) {(b)};
+\node[panel, anchor=south west] at ($(group c1r1.north west)+(-1.2,0.12)$) {(a)};
+\node[panel, anchor=south west] at ($(group c2r1.north west)+(-1.2,0.12)$) {(b)};
 \end{tikzpicture}
 \end{document}

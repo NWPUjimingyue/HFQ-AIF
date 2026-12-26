@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap
 import numpy as np
 
-TW = 7.16   # text width (in), elsarticle 5p double column
+TW = 6.50   # text width (in), elsarticle 3p single column
 CW = 3.46   # column width (in)
 
 # muted formal palette (deep, low-saturation tones; no green); every series also has its own marker

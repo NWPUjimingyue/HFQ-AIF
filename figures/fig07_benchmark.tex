@@ -1,6 +1,6 @@
 % Fig. 7: median network density of six controllers under (a) the synthetic 8-h ramp (eight test seeds)
 % and (b) the 8-h ramp of recorded Jinan demand J1 (six seeds). Data: pgfdata/fig7a_ramp.dat, fig7b_jinan.dat.
-\documentclass[border=1pt]{standalone}
+\documentclass[11pt,border=1pt]{standalone}
 \input{pgfstyle}
 \begin{document}
 \pgfplotsset{
@@ -12,7 +12,7 @@
   aif/.style={cred, line width=1.2pt, mark=diamond*, mark size=1.7pt},
 }
 \begin{tikzpicture}
-\begin{groupplot}[group style={group size=2 by 1, horizontal sep=1.25cm}, hfq, width=2.92cm, height=2.45cm,
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=1.95cm}, hfq, width=6.45cm, height=4.3cm,
   xmin=0, xmax=8, xtick={0,2,4,6,8}, xlabel={time (h)}, ylabel={network density},
   every axis plot/.append style={mark repeat=20, mark options={solid}}]
 \nextgroupplot[ymin=0, ymax=0.7, ytick={0,0.2,0.4,0.6}, yticklabels={0,0.2,0.4,0.6},
@@ -34,8 +34,8 @@
 \addplot[pig, mark phase=11] table[x=t, y=PI] {pgfdata/fig7b_jinan.dat};
 \addplot[aif, mark phase=17] table[x=t, y=AIF] {pgfdata/fig7b_jinan.dat};
 \end{groupplot}
-\node[panel, anchor=south west] at ($(group c1r1.north west)+(-0.98,0.10)$) {(a)};
-\node[panel, anchor=south west] at ($(group c2r1.north west)+(-0.98,0.10)$) {(b)};
+\node[panel, anchor=south west] at ($(group c1r1.north west)+(-1.2,0.12)$) {(a)};
+\node[panel, anchor=south west] at ($(group c2r1.north west)+(-1.2,0.12)$) {(b)};
 \node[anchor=south] at ($(group c1r1.north)!0.5!(group c2r1.north)+(0,0.40)$) {\pgfplotslegendfromname{benchlegend}};
 \end{tikzpicture}
 \end{document}

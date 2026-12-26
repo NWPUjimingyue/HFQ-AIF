@@ -1,4 +1,4 @@
-"""Table 3: controller benchmark on the test seeds. Usage: python make_table3.py"""
+"""Table 5: controller benchmark on the test seeds. Usage: python make_table3.py"""
 import pickle, numpy as np
 from analyze_grid import ramp_metrics
 from incident_metrics import inc_metrics

@@ -47,7 +47,7 @@ python fig09_realnet.py . ../code/out
 Run in `code/`:
 
 ```
-python make_table3.py                        # Table 3
+python make_table3.py                        # Table 5
 python text_numbers.py out                   # numbers quoted in Section 6
 ```
 
